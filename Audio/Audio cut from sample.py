@@ -6,9 +6,8 @@ from scipy.signal import fftconvolve, find_peaks
 import matplotlib.pyplot as plt
 from enum import Enum
 from pathlib import Path
-import tkinter as tk
 import selectionpopups
-import logging
+import audiologger
 
 class PEAK_SELECTION_METHOD(Enum):
     FIRST = 1
@@ -58,7 +57,7 @@ def find_matches(correlation: np.ndarray, threshold: float = 0.8) -> np.ndarray:
 
 def rescale_matches (matches: np.ndarray, from_sr: int | float, to_sr: int | float) -> np.ndarray:
     """Convierte los índices de coincidencia de la frecuencia origen a la frecuencia destino"""
-    return matches * (to_sr / from_sr)   
+    return (matches * (to_sr / from_sr)).astype(np.intp)   
 
 def save_to_dict(file_name: str, matches: np.ndarray) -> dict:
     """Guarda los índices de coincidencia en un diccionario."""
@@ -110,25 +109,26 @@ def save_audio(file_path: str, y: np.ndarray, sr: int | float) -> None:
     
 def main()-> None:
     # === Archivos de entrada ===
-    
+    logger = audiologger.setup_logging("Audio App")
     print("Selecciona la carpeta con los audios originales:")
     audios_path = selectionpopups.open_folder_dialog()
+    print("Selecciona el archivo con la muestra a encontrar:")
     sample_file = selectionpopups.open_file_dialog()
-    processed_file = "Audio/clean/HIIWW37.mp3"
-    REMOVE_SAMPLE = True  # Si es True, se usa el audio procesado para eliminar la muestra
+    print("Selecciona la carpeta donde se guardarán los audios procesados:")
+    processed_path = selectionpopups.open_folder_dialog()
     
     matches_dict: dict[str, Any] = {}
     
     y_sample, sr_sample = librosa.load(sample_file, sr=None, mono=False)
-    print(f"Muestra cargada: {sample_file} (sr={sr_sample}, shape={y_sample.shape})")
+    logger.debug(f"Muestra cargada: {sample_file} (sr={sr_sample}, shape={y_sample.shape})")
     y_sample_comp = adapt_signal(y_sample, sr_sample, SR_COMP)
     
 # === Cargar audios en ESTÉREO y a su sr nativo - mono=False conserva los canales ===
     filenames = read_audio_filenames(audios_path)
-    print(f"Archivos de audio encontrados: {filenames}")
+    logger.debug(f"Archivos de audio encontrados: {filenames}")
     for audio_file in filenames:
         y_audio, sr_audio = librosa.load(audio_file, sr=None, mono=False)
-        print(f"Audio cargado: {audio_file} (sr={sr_audio}, shape={y_audio.shape})")
+        logger.debug(f"Audio cargado: {audio_file} (sr={sr_audio}, shape={y_audio.shape})")
         y_audio_comp = adapt_signal(y_audio, sr_audio, SR_COMP)
 
         # Calcular correlación
@@ -140,10 +140,10 @@ def main()-> None:
     # Encontrar mejor coincidencia
         matches = find_matches(correlacion)
         matches_rescaled = rescale_matches(matches, SR_COMP, sr_audio)
-        print(f"Índices de coincidencia en frecuencia original: {matches_rescaled}")
-        print(f"Tiempo(s) de coincidencia: {[m / sr_audio for m in matches_rescaled]} segundos")
+        logger.debug(f"Índices de coincidencia en frecuencia original: {matches_rescaled}")
+        logger.debug(f"Tiempo(s) de coincidencia: {[int(m / sr_audio) for m in matches_rescaled]} segundos")
         matches_dict[audio_file] = matches_rescaled.tolist()
-    save_to_json(matches_dict, "Audio/matches.json")
+    save_to_json(matches_dict, "PyProjectsDLP/Audio/records/matches.json")
     
     
 """ 

@@ -54,6 +54,12 @@ class NonErrorFilter(logging.Filter):
     @override
     def filter(self, record: logging.LogRecord) -> bool:
         return record.levelno <= logging.INFO
+
+class NonNumbaFilter(logging.Filter):
+    """Filtro de logs para incluir solo mensajes de un nivel mínimo."""
+    @override
+    def filter(self, record: logging.LogRecord) -> bool:
+        return "numba" not in record.name.lower()
     
 def setup_logging(app_name: str) -> logging.Logger:
     config_file = pathlib.Path('PyProjectsDLP/Audio/logging_configs/logging_config.json')

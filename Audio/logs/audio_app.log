@@ -1,6 +1,32 @@
-[DEBUG   |mylogs         |Line 5|Audio App      ] 2025-10-24 09:45:37,548 - Este es un mensaje de debug de ejemplo.
-[INFO    |mylogs         |Line 6|Audio App      ] 2025-10-24 09:45:37,548 - Este es un mensaje de info de ejemplo.
-[DEBUG   |mylogs         |Line 5|Audio App      ] 2025-10-24 09:48:14,922 - Este es un mensaje de debug de ejemplo.
-[INFO    |mylogs         |Line 6|Audio App      ] 2025-10-24 09:48:14,923 - Este es un mensaje de info de ejemplo.
-[DEBUG   |selectionpopups|Line 24|Audio App      ] 2025-10-24 09:54:30,445 - Folder selected: C:/Python/PyProjects/Audios/original
-[DEBUG   |selectionpopups|Line 30|Audio App      ] 2025-10-24 09:54:39,554 - File selected: C:/Python/PyProjects/Audios/samples/HIIWW tune.mp3
+[DEBUG   |Audio cut from sample|Line 123|Audio App      ] 2025-10-24 10:50:25,678 - Muestra cargada: C:/Python/PyProjects/Audios/samples/HIIWW tune.mp3 (sr=44100, shape=(2, 396900))
+[DEBUG   |Audio cut from sample|Line 128|Audio App      ] 2025-10-24 10:50:26,600 - Archivos de audio encontrados: ['C:\\Python\\PyProjects\\Audios\\original\\HIIWW37.mp3', 'C:\\Python\\PyProjects\\Audios\\original\\HIIWW38.mp3']
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:50:28,098 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW37.mp3 (sr=44100, shape=(2, 72645120))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:50:40,607 - Índices de coincidencia en frecuencia original: [ 4255650.     37277051.9625 41207668.425  72237172.6125]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:50:40,607 - Tiempo(s) de coincidencia: [np.float64(96.5), np.float64(845.284625), np.float64(934.4142500000002), np.float64(1638.031125)] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:50:42,252 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW38.mp3 (sr=44100, shape=(2, 72556920))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:50:47,074 - Índices de coincidencia en frecuencia original: [ 4167450.     37188851.9625 41119468.425  72148972.6125]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:50:47,075 - Tiempo(s) de coincidencia: [np.float64(94.5), np.float64(843.284625), np.float64(932.4142500000002), np.float64(1636.031125)] segundos
+[DEBUG   |Audio cut from sample|Line 123|Audio App      ] 2025-10-24 10:54:21,251 - Muestra cargada: C:/Python/PyProjects/Audios/samples/HIIWW tune.mp3 (sr=44100, shape=(2, 396900))
+[DEBUG   |Audio cut from sample|Line 128|Audio App      ] 2025-10-24 10:54:22,216 - Archivos de audio encontrados: ['C:\\Python\\PyProjects\\Audios\\original\\HIIWW37.mp3', 'C:\\Python\\PyProjects\\Audios\\original\\HIIWW38.mp3']
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:54:23,758 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW37.mp3 (sr=44100, shape=(2, 72645120))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:54:29,725 - Índices de coincidencia en frecuencia original: [ 4255650.     37277051.9625 41207668.425  72237172.6125]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:54:29,725 - Tiempo(s) de coincidencia: [np.int64(96), np.int64(845), np.int64(934), np.int64(1638)] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:54:31,208 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW38.mp3 (sr=44100, shape=(2, 72556920))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:54:39,540 - Índices de coincidencia en frecuencia original: [ 4167450.     37188851.9625 41119468.425  72148972.6125]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:54:39,540 - Tiempo(s) de coincidencia: [np.int64(94), np.int64(843), np.int64(932), np.int64(1636)] segundos
+[DEBUG   |Audio cut from sample|Line 123|Audio App      ] 2025-10-24 10:55:50,930 - Muestra cargada: C:/Python/PyProjects/Audios/samples/HIIWW tune.mp3 (sr=44100, shape=(2, 396900))
+[DEBUG   |Audio cut from sample|Line 128|Audio App      ] 2025-10-24 10:55:51,933 - Archivos de audio encontrados: ['C:\\Python\\PyProjects\\Audios\\original\\HIIWW37.mp3', 'C:\\Python\\PyProjects\\Audios\\original\\HIIWW38.mp3']
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:55:53,460 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW37.mp3 (sr=44100, shape=(2, 72645120))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:55:58,095 - Índices de coincidencia en frecuencia original: [ 4255650.     37277051.9625 41207668.425  72237172.6125]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:55:58,095 - Tiempo(s) de coincidencia: [96, 845, 934, 1638] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:55:59,557 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW38.mp3 (sr=44100, shape=(2, 72556920))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:56:21,942 - Índices de coincidencia en frecuencia original: [ 4167450.     37188851.9625 41119468.425  72148972.6125]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:56:21,942 - Tiempo(s) de coincidencia: [94, 843, 932, 1636] segundos
+[DEBUG   |Audio cut from sample|Line 123|Audio App      ] 2025-10-24 10:59:28,132 - Muestra cargada: C:/Python/PyProjects/Audios/samples/HIIWW tune.mp3 (sr=44100, shape=(2, 396900))
+[DEBUG   |Audio cut from sample|Line 128|Audio App      ] 2025-10-24 10:59:29,076 - Archivos de audio encontrados: ['C:\\Python\\PyProjects\\Audios\\original\\HIIWW37.mp3', 'C:\\Python\\PyProjects\\Audios\\original\\HIIWW38.mp3']
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:59:30,599 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW37.mp3 (sr=44100, shape=(2, 72645120))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:59:35,302 - Índices de coincidencia en frecuencia original: [ 4255650 37277051 41207668 72237172]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:59:35,302 - Tiempo(s) de coincidencia: [96, 845, 934, 1638] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:59:36,908 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW38.mp3 (sr=44100, shape=(2, 72556920))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:59:41,489 - Índices de coincidencia en frecuencia original: [ 4167450 37188851 41119468 72148972]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:59:41,489 - Tiempo(s) de coincidencia: [94, 843, 932, 1636] segundos

@@ -1,9 +1,12 @@
 {
     "version": 1,
-    "disable_existing_loggers": false,
+    "disable_existing_loggers": true,
     "filters": {
         "NonError": {
             "()": "audiologger.NonErrorFilter"
+        },
+        "NonNumba": {
+            "()": "audiologger.NonNumbaFilter"
         }
     },
     "formatters": {
@@ -34,7 +37,7 @@
             "level": "DEBUG",
             "formatter": "detailed",
             "filters": [
-                "NonError"
+                "NonError", "NonNumba"
             ],
             "filename": "PyProjectsDLP/Audio/logs/audio_app.log",
             "maxBytes": 10000,
@@ -44,6 +47,9 @@
             "class": "logging.handlers.RotatingFileHandler",
             "level": "WARNING",
             "formatter": "json",
+            "filters": [
+                "NonNumba"
+            ],
             "filename": "PyProjectsDLP/Audio/logs/audio_app_log.jsonl",
             "maxBytes": 10000,
             "backupCount": 3
@@ -52,6 +58,9 @@
             "class": "logging.StreamHandler",
             "level": "DEBUG",
             "formatter": "simple",
+            "filters": [
+                "NonNumba"
+            ],
             "stream": "ext://sys.stdout"
         }
     },
