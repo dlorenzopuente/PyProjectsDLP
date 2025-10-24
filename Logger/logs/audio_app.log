@@ -1,0 +1,2 @@
+[DEBUG   |mylogs         |Line 5|Test App       ] 2025-10-23 15:10:09,909 - Este es un mensaje de debug de ejemplo.
+[INFO    |mylogs         |Line 6|Test App       ] 2025-10-23 15:10:09,909 - Este es un mensaje de info de ejemplo.

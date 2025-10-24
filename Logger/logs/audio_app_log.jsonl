@@ -1,0 +1,5 @@
+{"level": "DEBUG", "message": "Este es un mensaje de debug de ejemplo.", "timestamp": "2025-10-23T13:10:09.909095+00:00", "logger": "Test App", "module": "mylogs", "function": "main", "line": 5, "thread_name": "MainThread", "user": "test_user", "action": "debug_test"}
+{"level": "INFO", "message": "Este es un mensaje de info de ejemplo.", "timestamp": "2025-10-23T13:10:09.909373+00:00", "logger": "Test App", "module": "mylogs", "function": "main", "line": 6, "thread_name": "MainThread"}
+{"level": "WARNING", "message": "Este es un mensaje de advertencia de ejemplo.", "timestamp": "2025-10-23T13:10:09.909511+00:00", "logger": "Test App", "module": "mylogs", "function": "main", "line": 7, "thread_name": "MainThread"}
+{"level": "ERROR", "message": "Este es un mensaje de error de ejemplo.", "timestamp": "2025-10-23T13:10:09.910095+00:00", "logger": "Test App", "module": "mylogs", "function": "main", "line": 8, "thread_name": "MainThread"}
+{"level": "CRITICAL", "message": "Este es un mensaje cr\u00edtico de ejemplo.", "timestamp": "2025-10-23T13:10:09.910317+00:00", "logger": "Test App", "module": "mylogs", "function": "main", "line": 9, "thread_name": "MainThread"}

@@ -1,0 +1,68 @@
+{
+    "version": 1,
+    "disable_existing_loggers": false,
+    "filters": {
+        "NonError": {
+            "()": "audiologger.NonErrorFilter"
+        }
+    },
+    "formatters": {
+        "simple": {
+            "format": "%(levelname)-8s - %(message)s"
+        },
+        "detailed": {
+            "format": "[%(levelname)-8s|%(module)-15s|Line %(lineno)d|%(name)-15s] %(asctime)s - %(message)s",
+            "dateformat": "%Y-%m-%dT%H:%M:%S%z"
+        },
+        "json": {
+            "()": "audiologger.AudioJSONFormatter",
+            "fmt_keys": {
+                "level": "levelname",
+                "message": "message",
+                "timestamp": "timestamp",
+                "logger": "name",
+                "module": "module",
+                "function": "funcName",
+                "line": "lineno",
+                "thread_name": "threadName"
+            }
+        }
+    },
+    "handlers": {
+        "log_file_handler": {
+            "class": "logging.handlers.RotatingFileHandler",
+            "level": "DEBUG",
+            "formatter": "detailed",
+            "filters": [
+                "NonError"
+            ],
+            "filename": "Audio/logs/audio_app.log",
+            "maxBytes": 10000,
+            "backupCount": 3
+        },
+        "json_log_file_handler": {
+            "class": "logging.handlers.RotatingFileHandler",
+            "level": "DEBUG",
+            "formatter": "json",
+            "filename": "Audio/logs/audio_app_log.jsonl",
+            "maxBytes": 10000,
+            "backupCount": 3
+        },
+        "console_handler": {
+            "class": "logging.StreamHandler",
+            "level": "WARNING",
+            "formatter": "simple",
+            "stream": "ext://sys.stdout"
+        }
+    },
+    "loggers": {
+        "root": {
+            "level": "DEBUG",
+            "handlers": [
+                "console_handler",
+                "log_file_handler",
+                "json_log_file_handler"
+            ]
+        }
+    }
+}
