@@ -56,7 +56,7 @@ class NonErrorFilter(logging.Filter):
         return record.levelno <= logging.INFO
     
 def setup_logging(app_name: str) -> logging.Logger:
-    config_file = pathlib.Path('Logger/logging_configs/logging_config.json')
+    config_file = pathlib.Path('PyProjectsDLP/Logger/logging_configs/logging_config.json')
     with open(config_file, 'r') as f:
         logging_config = json.load(f)   
     logging.config.dictConfig(logging_config)

@@ -14,7 +14,7 @@ LOG_RECORD_BUILTIN_ATTRS = {
     "processName", "process", "message", "asctime"
 }
 
-class AudioJSONFormatter(logging.Formatter):
+class JSONFormatter(logging.Formatter):
     """Formateador de logs que produce salidas en formato JSON."""
     
     def __init__(self, *, fmt_keys: dict[str, str] | None = None) -> None:
@@ -56,7 +56,7 @@ class NonErrorFilter(logging.Filter):
         return record.levelno <= logging.INFO
     
 def setup_logging(app_name: str) -> logging.Logger:
-    config_file = pathlib.Path('Audio/logging_configs/logging_config.json')
+    config_file = pathlib.Path('PyProjectsDLP/Audio/logging_configs/logging_config.json')
     with open(config_file, 'r') as f:
         logging_config = json.load(f)   
     logging.config.dictConfig(logging_config)

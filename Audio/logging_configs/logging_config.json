@@ -15,7 +15,7 @@
             "dateformat": "%Y-%m-%dT%H:%M:%S%z"
         },
         "json": {
-            "()": "audiologger.AudioJSONFormatter",
+            "()": "audiologger.JSONFormatter",
             "fmt_keys": {
                 "level": "levelname",
                 "message": "message",
@@ -36,21 +36,21 @@
             "filters": [
                 "NonError"
             ],
-            "filename": "Audio/logs/audio_app.log",
+            "filename": "PyProjectsDLP/Audio/logs/audio_app.log",
             "maxBytes": 10000,
             "backupCount": 3
         },
         "json_log_file_handler": {
             "class": "logging.handlers.RotatingFileHandler",
-            "level": "DEBUG",
+            "level": "WARNING",
             "formatter": "json",
-            "filename": "Audio/logs/audio_app_log.jsonl",
+            "filename": "PyProjectsDLP/Audio/logs/audio_app_log.jsonl",
             "maxBytes": 10000,
             "backupCount": 3
         },
         "console_handler": {
             "class": "logging.StreamHandler",
-            "level": "WARNING",
+            "level": "DEBUG",
             "formatter": "simple",
             "stream": "ext://sys.stdout"
         }

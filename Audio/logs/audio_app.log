@@ -1,10 +1,6 @@
-[DEBUG   |mylogs         |Line 15|audio_app      ] 2025-10-23 14:40:35,369 - Este es un mensaje de debug de ejemplo.
-[INFO    |mylogs         |Line 16|audio_app      ] 2025-10-23 14:40:35,369 - Este es un mensaje de info de ejemplo.
-[DEBUG   |mylogs         |Line 15|audio_app      ] 2025-10-23 14:42:51,412 - Este es un mensaje de debug de ejemplo.
-[INFO    |mylogs         |Line 16|audio_app      ] 2025-10-23 14:42:51,412 - Este es un mensaje de info de ejemplo.
-[DEBUG   |mylogs         |Line 16|audio_app      ] 2025-10-23 14:50:47,604 - Este es un mensaje de debug de ejemplo.
-[INFO    |mylogs         |Line 17|audio_app      ] 2025-10-23 14:50:47,604 - Este es un mensaje de info de ejemplo.
-[DEBUG   |mylogs         |Line 5|app_name       ] 2025-10-23 14:59:15,092 - Este es un mensaje de debug de ejemplo.
-[INFO    |mylogs         |Line 6|app_name       ] 2025-10-23 14:59:15,093 - Este es un mensaje de info de ejemplo.
-[DEBUG   |mylogs         |Line 5|Audio App      ] 2025-10-23 15:00:36,125 - Este es un mensaje de debug de ejemplo.
-[INFO    |mylogs         |Line 6|Audio App      ] 2025-10-23 15:00:36,126 - Este es un mensaje de info de ejemplo.
+[DEBUG   |mylogs         |Line 5|Audio App      ] 2025-10-24 09:45:37,548 - Este es un mensaje de debug de ejemplo.
+[INFO    |mylogs         |Line 6|Audio App      ] 2025-10-24 09:45:37,548 - Este es un mensaje de info de ejemplo.
+[DEBUG   |mylogs         |Line 5|Audio App      ] 2025-10-24 09:48:14,922 - Este es un mensaje de debug de ejemplo.
+[INFO    |mylogs         |Line 6|Audio App      ] 2025-10-24 09:48:14,923 - Este es un mensaje de info de ejemplo.
+[DEBUG   |selectionpopups|Line 24|Audio App      ] 2025-10-24 09:54:30,445 - Folder selected: C:/Python/PyProjects/Audios/original
+[DEBUG   |selectionpopups|Line 30|Audio App      ] 2025-10-24 09:54:39,554 - File selected: C:/Python/PyProjects/Audios/samples/HIIWW tune.mp3
