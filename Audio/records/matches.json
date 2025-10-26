@@ -1,14 +1,38 @@
 {
-    "C:\\Python\\PyProjects\\Audios\\original\\HIIWW37.mp3": [
-        4255650,
-        37277051,
-        41207668,
-        72237172
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.08c- Metternich.mp3": [
+        5203800
     ],
-    "C:\\Python\\PyProjects\\Audios\\original\\HIIWW38.mp3": [
-        4167450,
-        37188851,
-        41119468,
-        72148972
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.06- The Duc d Orleans.mp3": [
+        4167450
+    ],
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.01- The Chain of Time.mp3": [
+        3969000
+    ],
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.05- The Barricades.mp3": [
+        3969000
+    ],
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.02- Charles The Simple.mp3": [
+        4674600
+    ],
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.08d- The Carbonari.mp3": [
+        5159700
+    ],
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.07- The Last King of France.mp3": [
+        3792600
+    ],
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.03- Help Yourself And Heaven Will Help You.mp3": [
+        4057200
+    ],
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.04- Stop The Presses.mp3": [
+        3528000
+    ],
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.08a- The Fait Accompli of 1830.mp3": [
+        5027400
+    ],
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.08b- The Belgian Revolution.mp3": [
+        4387950
+    ],
+    "/home/daniel/Escritorio/PyProjects/Audio/original/6.08e- The June Rebellion.mp3": [
+        5159700
     ]
 }

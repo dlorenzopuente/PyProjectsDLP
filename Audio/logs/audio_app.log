@@ -1,32 +1,38 @@
-[DEBUG   |Audio cut from sample|Line 123|Audio App      ] 2025-10-24 10:50:25,678 - Muestra cargada: C:/Python/PyProjects/Audios/samples/HIIWW tune.mp3 (sr=44100, shape=(2, 396900))
-[DEBUG   |Audio cut from sample|Line 128|Audio App      ] 2025-10-24 10:50:26,600 - Archivos de audio encontrados: ['C:\\Python\\PyProjects\\Audios\\original\\HIIWW37.mp3', 'C:\\Python\\PyProjects\\Audios\\original\\HIIWW38.mp3']
-[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:50:28,098 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW37.mp3 (sr=44100, shape=(2, 72645120))
-[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:50:40,607 - Õndices de coincidencia en frecuencia original: [ 4255650.     37277051.9625 41207668.425  72237172.6125]
-[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:50:40,607 - Tiempo(s) de coincidencia: [np.float64(96.5), np.float64(845.284625), np.float64(934.4142500000002), np.float64(1638.031125)] segundos
-[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:50:42,252 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW38.mp3 (sr=44100, shape=(2, 72556920))
-[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:50:47,074 - Õndices de coincidencia en frecuencia original: [ 4167450.     37188851.9625 41119468.425  72148972.6125]
-[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:50:47,075 - Tiempo(s) de coincidencia: [np.float64(94.5), np.float64(843.284625), np.float64(932.4142500000002), np.float64(1636.031125)] segundos
-[DEBUG   |Audio cut from sample|Line 123|Audio App      ] 2025-10-24 10:54:21,251 - Muestra cargada: C:/Python/PyProjects/Audios/samples/HIIWW tune.mp3 (sr=44100, shape=(2, 396900))
-[DEBUG   |Audio cut from sample|Line 128|Audio App      ] 2025-10-24 10:54:22,216 - Archivos de audio encontrados: ['C:\\Python\\PyProjects\\Audios\\original\\HIIWW37.mp3', 'C:\\Python\\PyProjects\\Audios\\original\\HIIWW38.mp3']
-[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:54:23,758 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW37.mp3 (sr=44100, shape=(2, 72645120))
-[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:54:29,725 - Õndices de coincidencia en frecuencia original: [ 4255650.     37277051.9625 41207668.425  72237172.6125]
-[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:54:29,725 - Tiempo(s) de coincidencia: [np.int64(96), np.int64(845), np.int64(934), np.int64(1638)] segundos
-[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:54:31,208 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW38.mp3 (sr=44100, shape=(2, 72556920))
-[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:54:39,540 - Õndices de coincidencia en frecuencia original: [ 4167450.     37188851.9625 41119468.425  72148972.6125]
-[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:54:39,540 - Tiempo(s) de coincidencia: [np.int64(94), np.int64(843), np.int64(932), np.int64(1636)] segundos
-[DEBUG   |Audio cut from sample|Line 123|Audio App      ] 2025-10-24 10:55:50,930 - Muestra cargada: C:/Python/PyProjects/Audios/samples/HIIWW tune.mp3 (sr=44100, shape=(2, 396900))
-[DEBUG   |Audio cut from sample|Line 128|Audio App      ] 2025-10-24 10:55:51,933 - Archivos de audio encontrados: ['C:\\Python\\PyProjects\\Audios\\original\\HIIWW37.mp3', 'C:\\Python\\PyProjects\\Audios\\original\\HIIWW38.mp3']
-[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:55:53,460 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW37.mp3 (sr=44100, shape=(2, 72645120))
-[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:55:58,095 - Õndices de coincidencia en frecuencia original: [ 4255650.     37277051.9625 41207668.425  72237172.6125]
-[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:55:58,095 - Tiempo(s) de coincidencia: [96, 845, 934, 1638] segundos
-[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:55:59,557 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW38.mp3 (sr=44100, shape=(2, 72556920))
-[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:56:21,942 - Õndices de coincidencia en frecuencia original: [ 4167450.     37188851.9625 41119468.425  72148972.6125]
-[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:56:21,942 - Tiempo(s) de coincidencia: [94, 843, 932, 1636] segundos
-[DEBUG   |Audio cut from sample|Line 123|Audio App      ] 2025-10-24 10:59:28,132 - Muestra cargada: C:/Python/PyProjects/Audios/samples/HIIWW tune.mp3 (sr=44100, shape=(2, 396900))
-[DEBUG   |Audio cut from sample|Line 128|Audio App      ] 2025-10-24 10:59:29,076 - Archivos de audio encontrados: ['C:\\Python\\PyProjects\\Audios\\original\\HIIWW37.mp3', 'C:\\Python\\PyProjects\\Audios\\original\\HIIWW38.mp3']
-[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:59:30,599 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW37.mp3 (sr=44100, shape=(2, 72645120))
-[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:59:35,302 - Õndices de coincidencia en frecuencia original: [ 4255650 37277051 41207668 72237172]
-[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:59:35,302 - Tiempo(s) de coincidencia: [96, 845, 934, 1638] segundos
-[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 10:59:36,908 - Audio cargado: C:\Python\PyProjects\Audios\original\HIIWW38.mp3 (sr=44100, shape=(2, 72556920))
-[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 10:59:41,489 - Õndices de coincidencia en frecuencia original: [ 4167450 37188851 41119468 72148972]
-[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 10:59:41,489 - Tiempo(s) de coincidencia: [94, 843, 932, 1636] segundos
+[DEBUG   |Audio cut from sample|Line 123|Audio App      ] 2025-10-24 17:14:43,399 - Muestra cargada: /home/daniel/Escritorio/PyProjects/Audio/samples/Revolutions_tune.mp3 (sr=44100, shape=(2, 176400))
+[DEBUG   |Audio cut from sample|Line 128|Audio App      ] 2025-10-24 17:15:06,480 - Archivos de audio encontrados: ['/home/daniel/Escritorio/PyProjects/Audio/original/6.08c- Metternich.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.06- The Duc d Orleans.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.01- The Chain of Time.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.05- The Barricades.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.02- Charles The Simple.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.08d- The Carbonari.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.07- The Last King of France.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.03- Help Yourself And Heaven Will Help You.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.04- Stop The Presses.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.08a- The Fait Accompli of 1830.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.08b- The Belgian Revolution.mp3', '/home/daniel/Escritorio/PyProjects/Audio/original/6.08e- The June Rebellion.mp3']
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:17:39,580 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.08c- Metternich.mp3 (sr=44100, shape=(2, 91648241))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:27:34,961 - √çndices de coincidencia en frecuencia original: [5203800]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:27:35,062 - Tiempo(s) de coincidencia: [118] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:27:42,051 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.06- The Duc d Orleans.mp3 (sr=44100, shape=(2, 63048960))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:27:45,968 - √çndices de coincidencia en frecuencia original: [4167450]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:27:45,968 - Tiempo(s) de coincidencia: [94] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:28:32,397 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.01- The Chain of Time.mp3 (sr=44100, shape=(2, 120734553))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:28:57,963 - √çndices de coincidencia en frecuencia original: [3969000]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:28:57,987 - Tiempo(s) de coincidencia: [90] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:29:49,400 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.05- The Barricades.mp3 (sr=44100, shape=(2, 103125649))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:30:00,225 - √çndices de coincidencia en frecuencia original: [3969000]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:30:00,312 - Tiempo(s) de coincidencia: [90] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:30:16,719 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.02- Charles The Simple.mp3 (sr=44100, shape=(2, 92839294))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:30:28,175 - √çndices de coincidencia en frecuencia original: [4674600]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:30:28,175 - Tiempo(s) de coincidencia: [106] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:30:44,152 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.08d- The Carbonari.mp3 (sr=44100, shape=(2, 110472388))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:30:52,997 - √çndices de coincidencia en frecuencia original: [5159700]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:30:52,998 - Tiempo(s) de coincidencia: [117] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:32:24,580 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.07- The Last King of France.mp3 (sr=44100, shape=(2, 127379792))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:34:50,935 - √çndices de coincidencia en frecuencia original: [3792600]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:34:51,043 - Tiempo(s) de coincidencia: [86] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:36:23,447 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.03- Help Yourself And Heaven Will Help You.mp3 (sr=44100, shape=(2, 108341396))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:36:41,053 - √çndices de coincidencia en frecuencia original: [4057200]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:36:41,053 - Tiempo(s) de coincidencia: [92] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:36:59,457 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.04- Stop The Presses.mp3 (sr=44100, shape=(2, 103936578))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:37:10,276 - √çndices de coincidencia en frecuencia original: [3528000]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:37:10,276 - Tiempo(s) de coincidencia: [80] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:37:22,634 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.08a- The Fait Accompli of 1830.mp3 (sr=44100, shape=(2, 91119525))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:37:29,804 - √çndices de coincidencia en frecuencia original: [5027400]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:37:29,805 - Tiempo(s) de coincidencia: [114] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:37:39,850 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.08b- The Belgian Revolution.mp3 (sr=44100, shape=(2, 95182232))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:37:45,126 - √çndices de coincidencia en frecuencia original: [4387950]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:37:45,126 - Tiempo(s) de coincidencia: [99] segundos
+[DEBUG   |Audio cut from sample|Line 131|Audio App      ] 2025-10-24 17:37:59,563 - Audio cargado: /home/daniel/Escritorio/PyProjects/Audio/original/6.08e- The June Rebellion.mp3 (sr=44100, shape=(2, 90370798))
+[DEBUG   |Audio cut from sample|Line 143|Audio App      ] 2025-10-24 17:38:39,984 - √çndices de coincidencia en frecuencia original: [5159700]
+[DEBUG   |Audio cut from sample|Line 144|Audio App      ] 2025-10-24 17:38:39,984 - Tiempo(s) de coincidencia: [117] segundos

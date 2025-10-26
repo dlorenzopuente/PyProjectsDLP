@@ -57,7 +57,23 @@ def find_matches(correlation: np.ndarray, threshold: float = 0.8) -> np.ndarray:
 
 def rescale_matches (matches: np.ndarray, from_sr: int | float, to_sr: int | float) -> np.ndarray:
     """Convierte los índices de coincidencia de la frecuencia origen a la frecuencia destino"""
-    return (matches * (to_sr / from_sr)).astype(np.intp)   
+    return (matches * (to_sr / from_sr)).astype(np.intp)
+
+def define_slices(matches: np.ndarray, profile: list[bool], last_index: int) -> list[tuple[int, int]]:
+    """Define las porciones a cortar basándose en los índices de coincidencia y un perfil booleano."""
+    slices = []
+    start_index = 0
+    for match, start in zip(matches, profile):
+        if start:
+            start_index = int(match)
+            final = True
+        else:
+            slices.append((start_index, int(match))) 
+            final = False
+    if final:
+        slices.append((start_index, last_index))  
+    return slices
+
 
 def save_to_dict(file_name: str, matches: np.ndarray) -> dict:
     """Guarda los índices de coincidencia en un diccionario."""
@@ -93,6 +109,34 @@ def match_index_at_sample_end(match_index: int, sample_length: int) -> int:
     
     return match_index + sample_length
 
+def cut_slice(y: np.ndarray, lower_index: int, higher_index: int) -> np.ndarray:
+    """Corta una porción del audio entre dos índices."""
+    
+    if y.ndim == 2:
+        return y[:, lower_index:higher_index]  # mantener ambos canales
+    else:
+        return y[lower_index:higher_index]
+
+def remove_slice(y: np.ndarray, lower_index: int, higher_index: int) -> np.ndarray:
+    """Elimina una porción del audio entre dos índices."""
+    
+    if y.ndim == 2:
+        return np.concatenate((y[:, :lower_index], y[:, higher_index:]), axis=1)  # mantener ambos canales
+    else:
+        return np.concatenate((y[:lower_index], y[higher_index:]))
+    
+def remove_slices(y: np.ndarray, slices: list[tuple[int, int]]) -> np.ndarray:
+    """Elimina múltiples porciones del audio dadas por una lista de tuplas (lower_index, higher_index)."""
+    
+    y_processed = y
+    offset = 0  # para ajustar los índices después de cada eliminación
+    for lower_index, higher_index in slices:
+        adjusted_lower = lower_index - offset
+        adjusted_higher = higher_index - offset
+        y_processed = remove_slice(y_processed, adjusted_lower, adjusted_higher)
+        offset += (higher_index - lower_index)
+    return y_processed
+    
 def cut_audio_at_match(y_full: np.ndarray, match_index: int) -> np.ndarray:
     """Corta el audio original en el punto de coincidencia."""
     
@@ -135,7 +179,7 @@ def main()-> None:
         correlacion = correlate_signals(y_audio_comp, y_sample_comp)
 
         # Graficar correlación
-        plot_correlation(correlacion, sr_audio, SR_COMP)
+        # plot_correlation(correlacion, sr_audio, SR_COMP)
 
     # Encontrar mejor coincidencia
         matches = find_matches(correlacion)
@@ -143,6 +187,8 @@ def main()-> None:
         logger.debug(f"Índices de coincidencia en frecuencia original: {matches_rescaled}")
         logger.debug(f"Tiempo(s) de coincidencia: {[int(m / sr_audio) for m in matches_rescaled]} segundos")
         matches_dict[audio_file] = matches_rescaled.tolist()
+        slices = define_slices(matches_rescaled, [False, True] * (len(matches_rescaled) // 2 + 1), len(y_audio[0]))   
+        logger.debug(f"Porciones a eliminar: {slices}")
     save_to_json(matches_dict, "PyProjectsDLP/Audio/records/matches.json")
     
     
